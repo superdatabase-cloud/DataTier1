@@ -1,4 +1,23 @@
 {
-  "users": {},
-  "refCodeIndex": {}
+  "users": {
+    "1342932763": {
+      "id": "1342932763",
+      "username": "NpcRehat",
+      "firstName": "𝐍𝐏𝐂 𝐆𝐎𝐃𝐇𝐀𝐍𝐃 𝐏𝐑𝐈𝐌𝐄 𝙾𝙵 𝙻𝙴𝚃𝙽𝙰𝙽 (akun dijual 35k minat? pm)",
+      "lastName": null,
+      "joinedAt": 1797768153806,
+      "verified": false,
+      "refCode": "5jFd0vGLsP",
+      "referrerId": null,
+      "referrerCredited": false,
+      "referrals": [],
+      "pendingReferrals": [],
+      "balance": 0,
+      "withdrawHistory": [],
+      "canWithdrawAt": 1797854553806
+    }
+  },
+  "refCodeIndex": {
+    "5jFd0vGLsP": "1342932763"
+  }
 }
