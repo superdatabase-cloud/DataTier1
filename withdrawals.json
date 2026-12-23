@@ -6,7 +6,7 @@
       "amount": 120000,
       "methodId": "dana",
       "account": "089987765193",
-      "status": "awaiting_fee",
+      "status": "cancelled",
       "feeAmount": 12000,
       "feeTotal": 12353,
       "feeTransactionId": "MYWA-26XX-12V4-23X3",
