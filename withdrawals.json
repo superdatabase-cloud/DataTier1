@@ -32,7 +32,7 @@
       "amount": 120000,
       "methodId": "dana",
       "account": "081279197371",
-      "status": "awaiting_fee",
+      "status": "fee_expired",
       "feeAmount": 1200,
       "feeTotal": 1303,
       "feeTransactionId": "THQE-26MQ-12V7-23YL",
