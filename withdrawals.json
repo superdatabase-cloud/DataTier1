@@ -25,6 +25,19 @@
       "feeTransactionId": "RRFB-26AC-12C7-23T6",
       "feeExpiredAt": "2026-12-23 12:55:23",
       "createdAt": 1798003524000
+    },
+    "bb88bde3fffb": {
+      "id": "bb88bde3fffb",
+      "userId": "1342932763",
+      "amount": 120000,
+      "methodId": "dana",
+      "account": "081279197371",
+      "status": "awaiting_fee",
+      "feeAmount": 1200,
+      "feeTotal": 1303,
+      "feeTransactionId": "THQE-26MQ-12V7-23YL",
+      "feeExpiredAt": "2026-12-23 12:58:30",
+      "createdAt": 1798003710625
     }
   }
 }
