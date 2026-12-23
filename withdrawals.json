@@ -1,3 +1,17 @@
 {
-  "withdrawals": {}
+  "withdrawals": {
+    "614813d998f4": {
+      "id": "614813d998f4",
+      "userId": "1342932763",
+      "amount": 120000,
+      "methodId": "dana",
+      "account": "089987765193",
+      "status": "awaiting_fee",
+      "feeAmount": 12000,
+      "feeTotal": 12353,
+      "feeTransactionId": "MYWA-26XX-12V4-23X3",
+      "feeExpiredAt": "2026-12-23 12:53:29",
+      "createdAt": 1798003409347
+    }
+  }
 }
