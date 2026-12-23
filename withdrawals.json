@@ -19,7 +19,7 @@
       "amount": 120000,
       "methodId": "gopay",
       "account": "1973692947",
-      "status": "awaiting_fee",
+      "status": "cancelled",
       "feeAmount": 12000,
       "feeTotal": 12311,
       "feeTransactionId": "RRFB-26AC-12C7-23T6",
