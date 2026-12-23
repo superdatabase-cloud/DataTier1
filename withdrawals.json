@@ -12,6 +12,19 @@
       "feeTransactionId": "MYWA-26XX-12V4-23X3",
       "feeExpiredAt": "2026-12-23 12:53:29",
       "createdAt": 1798003409347
+    },
+    "0665f054760b": {
+      "id": "0665f054760b",
+      "userId": "1342932763",
+      "amount": 120000,
+      "methodId": "gopay",
+      "account": "1973692947",
+      "status": "awaiting_fee",
+      "feeAmount": 12000,
+      "feeTotal": 12311,
+      "feeTransactionId": "RRFB-26AC-12C7-23T6",
+      "feeExpiredAt": "2026-12-23 12:55:23",
+      "createdAt": 1798003524000
     }
   }
 }
