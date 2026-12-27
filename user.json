@@ -56,7 +56,7 @@
       "firstName": "gacir",
       "lastName": null,
       "joinedAt": 1798345066446,
-      "verified": false,
+      "verified": true,
       "refCode": "MikjeseD1S",
       "referrerId": null,
       "referrerCredited": false,
